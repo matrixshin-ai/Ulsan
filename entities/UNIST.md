@@ -97,6 +97,7 @@ updated: 2026-11-29T00:00:00Z
 
 ## 관련 항목
 
+- 엔티티: [[entities/울산대학교]] · [[entities/HD현대중공업]]
 - [[concepts/울산-산업전환]] — UNIST 넥서스 전략의 전체 맥락(LLM→SLM→DX→Physical AI 파이프라인)
 - [[entities/울산연구원]] / [[entities/울산테크노파크]] — 산업 AX 협업 파트너 기관
 - [[entities/김상욱]] — UNIST 중심 산업 AX 전략 수립 지시
